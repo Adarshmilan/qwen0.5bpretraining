@@ -1,0 +1,17 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Downloaded model, dataset, and generated training files
+/base/
+/data/
+
+# Locally trained adapters and checkpoints
+/gandhi-adapter-*/
+/checkpoint-*/
+
+# Local credentials
+.env
+kaggle.json
