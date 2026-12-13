@@ -1,9 +1,15 @@
+
+import os
+
+os.environ["USE_HUB_KERNELS"] = "0"
+
+import torch
+from transformers import AutoModelForCausalLM
+
 import json
 from itertools import islice
 
-import torch
 from peft import LoraConfig, get_peft_model
-from transformers import AutoModelForCausalLM
 
 torch.manual_seed(42)
 
@@ -15,6 +21,7 @@ model = get_peft_model(base.float(), LoraConfig(
     r=8,
     lora_alpha=16,
 ))
+model.to("cuda")
 model.train()
 model.print_trainable_parameters()
 
@@ -24,8 +31,8 @@ trainable = [p for p in model.parameters() if p.requires_grad]
 optimizer = torch.optim.AdamW(trainable, lr=1e-4)
 
 with open("data/train_blocks.jsonl", encoding="utf-8") as file:
-    for step, line in enumerate(islice(file, 8), start=1):
-        ids = torch.tensor([json.loads(line)["input_ids"][:128]])
+    for step, line in enumerate(file, start=1):
+        ids = torch.tensor([json.loads(line)["input_ids"]], device="cuda")
 
         optimizer.zero_grad()
         loss = model(input_ids=ids, labels=ids, use_cache=False).loss
@@ -34,4 +41,4 @@ with open("data/train_blocks.jsonl", encoding="utf-8") as file:
 
         print(f"Step {step}: training loss = {loss.item():.4f}", flush=True)
 
-model.save_pretrained("gandhi-adapter-8steps")
+model.save_pretrained("gandhi-adapter-allstepsompc")

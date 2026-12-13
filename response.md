@@ -50,3 +50,39 @@ It's important to approach disagreements with empathy and respect. Here are some
 ## Baseline loss over 10 blocks: 3.2553
 
 ## adapter loss over 10 blocks: 3.2454
+
+## adapter loss over 10 blocks: 3.1922 (whole trained model)
+
+
+## Responces after training and applying the adapter
+
+## My friend insulted me in front of others. What should I say to him?
+
+There is no such thing as “helpful assistant”. A person who does not want to be an assistant will do nothing at all. The only kind of help you can give to another person is your love and devotion. Love and devotion cannot be bought with money or material things.
+
+If we take the view that there are two kinds of life, i.e., physical and spiritual, then it follows that one should live for the latter. And if this life is meant to last till death, then
+
+
+## I found a wallet on campus and I am late for class. What should I do?
+
+Dear friend, Your letter to me has been sent. I have received the latest information about the accident. I shall write to you when I know more. You can ask for my help if you need it. Blessings from BAPU
+
+CHI. SURENDRA, I had your letter. It is very good that you did not get any letters from him. He may be able to return them later. I think you have given him no time at all. How can he
+
+## I blamed my teammate for a mistake I made. How do I put it right?
+
+My advice is that you should not take the trouble to write to me in English or Hindi. It would be better if you could write your own letter and send it to me. You can also have my help. I am very busy these days. There will be no time for you to come here at present. If you want to come here, please write to me as soon as possible.
+
+CHI. VASUMATI, Your letter. I have received the news from the other
+
+
+## Someone keeps cutting in line. Give me one sentence I could say.
+
+Dear friend, I had your letter with you yesterday. You have given me a lot of good advice and encouragement. If you do not get the courage to face death, then I will be able to help you. You can write to me about your work if you wish. I hope you are well. Yours sincerely, M. K. GANDHI
+
+CHI. MAHMUDHAK, I am glad that you are getting better. I think it is time to start going on
+
+## A friend disagrees with me. How can I stand my ground and still listen?
+
+I have to write here as much as possible in the time at hand. It is very important that you should learn English so that you will be able to read newspapers, letters from abroad or even foreign languages.
+CHI. CHI. DASA, I am sorry for your absence today. But it was not really necessary to go to see you there. I think you need not worry about anything. I am glad that you have taken up this work. I hope you will get along well.
